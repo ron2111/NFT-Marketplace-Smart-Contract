@@ -10,9 +10,21 @@
   "license": "ISC",
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^2.0.2",
-    "hardhat": "^2.13.0"
+    "hardhat": "^2.30.0"
   },
   "dependencies": {
     "@openzeppelin/contracts": "^4.8.2"
+  },
+  "overrides": {
+    "tmp": "^0.2.7",
+    "ws": "^8.23.4",
+    "undici": "^6.29.2",
+    "adm-zip": "^0.6.1",
+    "uuid": "^11.1.1",
+    "mocha": {
+      "glob": "^13.0.7",
+      "minimatch": "^11.0.26",
+      "serialize-javascript": "^7.1.6"
+    }
   }
 }
